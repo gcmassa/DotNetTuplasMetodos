@@ -1,0 +1,5 @@
+Teste arquivo leitura 12345
+Linha 2
+LInha 3
+Linha 4
+Linha 5
